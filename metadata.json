@@ -1,0 +1,6 @@
+{
+  "name": "Jessel Souza - Curso de Canto & Música",
+  "description": "Cante com Confiança Club com Jessel Souza — formado em Música (Licenciatura), pós-graduado em Música e Cognição, graduando em Fonoaudiologia e vocalista da Banda Nave Som.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
