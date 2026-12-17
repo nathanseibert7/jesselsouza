@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Sparkles, Instagram } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 interface NavbarProps {
@@ -10,7 +10,6 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({ onContactClick }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -105,9 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onContactClick }) => {
           </a>
 
           <a
-            href={kiwifyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PLANS_SECTION_ANCHOR}
             onClick={() => trackInitiateCheckout()}
             className="px-5 py-2.5 text-xs sm:text-sm font-bold tracking-wide text-white bg-[#E31837] hover:bg-[#c4122d] rounded-lg shadow-lg shadow-[#E31837]/30 hover:shadow-[#E31837]/50 transition-all transform hover:-translate-y-0.5 active:translate-y-0 whitespace-nowrap shrink-0 flex items-center gap-2"
           >
@@ -119,9 +116,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onContactClick }) => {
         {/* Mobile menu button */}
         <div className="flex sm:hidden items-center gap-3">
           <a
-            href={kiwifyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PLANS_SECTION_ANCHOR}
             onClick={() => trackInitiateCheckout()}
             className="px-3.5 py-1.5 text-xs font-bold text-white bg-[#E31837] rounded-md shadow"
           >
@@ -223,10 +218,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onContactClick }) => {
             </a>
             <div className="pt-2 flex flex-col gap-3">
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackInitiateCheckout()}
+                href={PLANS_SECTION_ANCHOR}
+                onClick={() => {
+                  trackInitiateCheckout();
+                  setMobileMenuOpen(false);
+                }}
                 className="w-full text-center py-3 text-sm font-bold text-white bg-[#E31837] rounded-lg shadow-lg block"
               >
                 Inscreva-se Aqui

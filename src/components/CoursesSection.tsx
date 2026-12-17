@@ -1,5 +1,5 @@
 import { Music, Sparkles, Check, ArrowUpRight, BookOpen } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 import startBannerImg from '../assets/images/cante_start_wide_1796240545877.jpg';
 
@@ -8,7 +8,6 @@ interface CoursesSectionProps {
 }
 
 export const CoursesSection: React.FC<CoursesSectionProps> = ({ onSelectCourse }) => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   return (
     <section id="cursos" className="py-24 sm:py-32 bg-[#0F172A] relative">
@@ -80,9 +79,7 @@ export const CoursesSection: React.FC<CoursesSectionProps> = ({ onSelectCourse }
 
               <div>
                 <a
-                  href={kiwifyUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={PLANS_SECTION_ANCHOR}
                   onClick={() => trackInitiateCheckout()}
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-[#E31837] hover:bg-[#c4122d] rounded-xl shadow-lg shadow-[#E31837]/20 transition-all transform hover:-translate-y-0.5"
                 >
@@ -122,9 +119,7 @@ export const CoursesSection: React.FC<CoursesSectionProps> = ({ onSelectCourse }
               </p>
             </div>
             <a
-              href={kiwifyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={PLANS_SECTION_ANCHOR}
               onClick={() => trackInitiateCheckout()}
               className="text-xs font-semibold text-slate-200 group-hover:text-[#E31837] flex items-center gap-1.5 transition-colors pt-2 border-t border-white/5"
             >
@@ -158,9 +153,7 @@ export const CoursesSection: React.FC<CoursesSectionProps> = ({ onSelectCourse }
               </p>
             </div>
             <a
-              href={kiwifyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={PLANS_SECTION_ANCHOR}
               onClick={() => trackInitiateCheckout()}
               className="text-xs font-semibold text-slate-200 group-hover:text-[#E31837] flex items-center gap-1.5 transition-colors pt-2 border-t border-white/5"
             >
@@ -194,9 +187,7 @@ export const CoursesSection: React.FC<CoursesSectionProps> = ({ onSelectCourse }
               </p>
             </div>
             <a
-              href={kiwifyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={PLANS_SECTION_ANCHOR}
               onClick={() => trackInitiateCheckout()}
               className="text-xs font-semibold text-slate-200 group-hover:text-[#E31837] flex items-center gap-1.5 transition-colors pt-2 border-t border-white/5"
             >

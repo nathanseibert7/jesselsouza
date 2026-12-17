@@ -1,10 +1,9 @@
 import React from 'react';
 import { Phone, ArrowUp, Instagram, ExternalLink } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 export const Footer: React.FC = () => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   const scrollToTop = () => {
     if (typeof window !== 'undefined') {
@@ -48,7 +47,7 @@ export const Footer: React.FC = () => {
             <a href="#comparacao" className="hover:text-white transition-colors">Comparação</a>
             <a href="#seguranca" className="hover:text-white transition-colors">Segurança</a>
             <a href="#faq" className="hover:text-white transition-colors">FAQ</a>
-            <a href={kiwifyUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackInitiateCheckout()} className="text-[#E31837] hover:underline font-bold flex items-center gap-1">
+            <a href={PLANS_SECTION_ANCHOR} onClick={() => trackInitiateCheckout()} className="text-[#E31837] hover:underline font-bold flex items-center gap-1">
               <span>Inscreva-se Aqui</span>
               <ExternalLink className="w-3 h-3" />
             </a>

@@ -10,7 +10,7 @@ import {
   ChevronDown,
 } from 'lucide-react';
 
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 interface ClubPillar {
@@ -66,7 +66,6 @@ const CLUB_PILLARS: ClubPillar[] = [
 ];
 
 export const ClubSection: React.FC = () => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   return (
     <section
@@ -113,9 +112,7 @@ export const ClubSection: React.FC = () => {
             {/* Action buttons */}
             <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-stretch sm:items-center lg:items-stretch xl:items-center gap-3">
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PLANS_SECTION_ANCHOR}
                 onClick={() => trackInitiateCheckout()}
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-bold text-white bg-[#E31837] hover:bg-[#c4122d] rounded-xl shadow-lg shadow-[#E31837]/25 transition-all transform hover:-translate-y-0.5 whitespace-nowrap"
               >

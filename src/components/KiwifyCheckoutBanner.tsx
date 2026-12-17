@@ -1,10 +1,10 @@
 import React from 'react';
 import { Sparkles, ArrowRight, ShieldCheck, CheckCircle2, Zap, CreditCard } from 'lucide-react';
 import { trackInitiateCheckout } from '../utils/pixel';
-
-// Links de checkout da Kiwify (um por plano)
-const KIWIFY_MENSAL_URL = 'https://pay.kiwify.com.br/mGAYls0';
-const KIWIFY_ANUAL_URL = 'https://pay.kiwify.com.br/RgXjyR1';
+import {
+  KIWIFY_ANNUAL_CHECKOUT_URL as KIWIFY_ANUAL_URL,
+  KIWIFY_MONTHLY_CHECKOUT_URL as KIWIFY_MENSAL_URL,
+} from '../config/pricing';
 
 export const KiwifyCheckoutBanner: React.FC = () => {
   return (

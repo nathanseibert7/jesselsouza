@@ -3,7 +3,14 @@
  * e links de checkout do Cante com Confiança Club.
  */
 
-export const EXISTING_KIWIFY_CHECKOUT_URL = 'https://pay.kiwify.com.br/9vKiOSb';
+/** Checkout oficial da Kiwify para o Plano Mensal. */
+export const KIWIFY_MONTHLY_CHECKOUT_URL = 'https://pay.kiwify.com.br/mGAYls0';
+
+/** Checkout oficial da Kiwify para o Plano Anual. */
+export const KIWIFY_ANNUAL_CHECKOUT_URL = 'https://pay.kiwify.com.br/RgXjyR1';
+
+/** Âncora da seção Planos, destino dos botões genéricos de compra. */
+export const PLANS_SECTION_ANCHOR = '#planos';
 
 export interface PricingConfig {
   monthly: {
@@ -13,7 +20,7 @@ export interface PricingConfig {
     periodLabel: string;
     description: string;
     ctaLabel: string;
-    /** Insira aqui o link específico do checkout mensal quando disponível. */
+    /** Link de checkout da Kiwify do plano mensal. */
     checkoutUrl: string;
     features: string[];
   };
@@ -31,7 +38,7 @@ export interface PricingConfig {
     accessDurationLabel: string;
     description: string;
     ctaLabel: string;
-    /** Link de checkout existente preservado para o Club. */
+    /** Link de checkout da Kiwify do plano anual. */
     checkoutUrl: string;
     features: string[];
   };
@@ -45,7 +52,7 @@ export const CLUB_PRICING_CONFIG: PricingConfig = {
     periodLabel: 'por mês',
     description: 'Para quem prefere flexibilidade e pagamento mês a mês.',
     ctaLabel: 'QUERO O PLANO MENSAL',
-    checkoutUrl: '',
+    checkoutUrl: KIWIFY_MONTHLY_CHECKOUT_URL,
     features: [
       'Acesso online ao Cante com Confiança Club',
       'Cante com Confiança START e trilhas do Club',
@@ -68,7 +75,7 @@ export const CLUB_PRICING_CONFIG: PricingConfig = {
     accessDurationLabel: 'Acesso por 12 meses',
     description: 'A opção completa e mais vantajosa para evoluir sua voz durante o ano inteiro.',
     ctaLabel: 'QUERO GARANTIR MEU ACESSO',
-    checkoutUrl: EXISTING_KIWIFY_CHECKOUT_URL,
+    checkoutUrl: KIWIFY_ANNUAL_CHECKOUT_URL,
     features: [
       'Acesso por 12 meses ao Cante com Confiança Club',
       'Cante com Confiança START + Cante com Confiança PRO',

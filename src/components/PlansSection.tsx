@@ -2,7 +2,7 @@ import React from 'react';
 import { Check, ArrowRight, ShieldCheck, Zap, Lock } from 'lucide-react';
 import {
   CLUB_PRICING_CONFIG,
-  EXISTING_KIWIFY_CHECKOUT_URL,
+  PLANS_SECTION_ANCHOR,
   formatBRL,
   getAnnualPricingMetrics,
 } from '../config/pricing';
@@ -265,9 +265,7 @@ export const PlansSection: React.FC<PlansSectionProps> = ({ onSelectPlan }) => {
           </div>
 
           <a
-            href={EXISTING_KIWIFY_CHECKOUT_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PLANS_SECTION_ANCHOR}
             onClick={() => trackInitiateCheckout()}
             className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-sm text-white bg-[#E31837] hover:bg-[#c4122d] shadow-xl shadow-[#E31837]/30 whitespace-nowrap shrink-0 transform hover:-translate-y-0.5 transition-all"
           >
