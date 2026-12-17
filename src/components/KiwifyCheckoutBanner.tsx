@@ -1,11 +1,12 @@
 import React from 'react';
-import { Sparkles, ArrowRight, ShieldCheck, CheckCircle2, Zap } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { Sparkles, ArrowRight, ShieldCheck, CheckCircle2, Zap, CreditCard } from 'lucide-react';
 import { trackInitiateCheckout } from '../utils/pixel';
 
-export const KiwifyCheckoutBanner: React.FC = () => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
+// Links de checkout da Kiwify (um por plano)
+const KIWIFY_MENSAL_URL = 'https://pay.kiwify.com.br/mGAYls0';
+const KIWIFY_ANUAL_URL = 'https://pay.kiwify.com.br/RgXjyR1';
 
+export const KiwifyCheckoutBanner: React.FC = () => {
   return (
     <section className="py-16 sm:py-24 bg-[#0F172A] relative overflow-hidden">
       {/* Glow */}
@@ -68,16 +69,29 @@ export const KiwifyCheckoutBanner: React.FC = () => {
                 </span>
               </div>
 
-              <div>
+              {/* Dois botões: plano anual (destaque) e plano mensal */}
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <a
-                  href={kiwifyUrl}
+                  href={KIWIFY_ANUAL_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackInitiateCheckout()}
                   className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl font-bold text-base text-white bg-[#E31837] hover:bg-[#c4122d] shadow-xl shadow-[#E31837]/40 hover:shadow-[#E31837]/60 transition-all transform hover:-translate-y-0.5 active:translate-y-0 group"
                 >
                   <Zap className="w-5 h-5 fill-current" />
-                  <span>Inscreva-se Aqui</span>
+                  <span>Plano Anual</span>
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </a>
+
+                <a
+                  href={KIWIFY_MENSAL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackInitiateCheckout()}
+                  className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl font-bold text-base text-white border-2 border-[#E31837] hover:bg-[#E31837]/15 transition-all transform hover:-translate-y-0.5 active:translate-y-0 group"
+                >
+                  <CreditCard className="w-5 h-5" />
+                  <span>Plano Mensal</span>
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </a>
               </div>
