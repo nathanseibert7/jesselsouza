@@ -1,6 +1,6 @@
 import React from 'react';
 import { GraduationCap, Brain, Stethoscope, Instagram, ExternalLink, Sparkles } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 interface AcademicCredential {
@@ -31,7 +31,6 @@ const ACADEMIC_CREDENTIALS: AcademicCredential[] = [
 ];
 
 export const AboutSection: React.FC = () => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   return (
     <section id="sobre" className="py-24 sm:py-32 bg-[#0F172A] relative border-t border-white/5">
@@ -142,9 +141,7 @@ export const AboutSection: React.FC = () => {
             {/* Action link */}
             <div>
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PLANS_SECTION_ANCHOR}
                 onClick={() => trackInitiateCheckout()}
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-sm text-white bg-[#E31837] hover:bg-[#c4122d] shadow-lg shadow-[#E31837]/30 transition-all transform hover:-translate-y-0.5"
               >

@@ -8,12 +8,11 @@ import {
   ArrowUpRight,
   Info,
 } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 import startBannerImg from '../assets/images/cante_start_wide_1796240545877.jpg';
 
 export const ClubContentsSection: React.FC = () => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   return (
     <section
@@ -82,9 +81,7 @@ export const ClubContentsSection: React.FC = () => {
             <div className="px-6 sm:px-8 pb-6 sm:pb-8 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400">
               <span>Ponto de partida e consolidação da voz</span>
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PLANS_SECTION_ANCHOR}
                 onClick={() => trackInitiateCheckout()}
                 className="text-slate-200 hover:text-[#E31837] font-semibold inline-flex items-center gap-1 transition-colors whitespace-nowrap"
               >
@@ -130,9 +127,7 @@ export const ClubContentsSection: React.FC = () => {
             <div className="px-6 sm:px-8 pb-6 sm:pb-8 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400">
               <span>Caminho de evolução contínua</span>
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PLANS_SECTION_ANCHOR}
                 onClick={() => trackInitiateCheckout()}
                 className="text-[#E31837] hover:text-white font-semibold inline-flex items-center gap-1 transition-colors whitespace-nowrap"
               >
@@ -257,9 +252,7 @@ export const ClubContentsSection: React.FC = () => {
           </div>
 
           <a
-            href={kiwifyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PLANS_SECTION_ANCHOR}
             onClick={() => trackInitiateCheckout()}
             className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-white bg-[#E31837] hover:bg-[#c4122d] shadow-lg shadow-[#E31837]/30 transition-all transform hover:-translate-y-0.5 whitespace-nowrap shrink-0"
           >

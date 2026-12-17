@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, Mic, ShieldCheck, Sparkles, Instagram } from 'lucide-react';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 interface HeroProps {
@@ -8,7 +8,6 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   return (
     <section
@@ -67,9 +66,7 @@ export const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
             {/* Primary Action Buttons (Prominent Kiwify CTA + WhatsApp) */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a
-                href={kiwifyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={PLANS_SECTION_ANCHOR}
                 onClick={() => trackInitiateCheckout()}
                 className="inline-flex items-center justify-center gap-3 px-8 py-4 text-base font-bold text-white bg-[#E31837] hover:bg-[#c4122d] rounded-xl shadow-xl shadow-[#E31837]/35 hover:shadow-[#E31837]/60 transition-all transform hover:-translate-y-0.5 active:translate-y-0 text-center group"
               >

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Volume2, Sparkles, Instagram, ArrowRight } from 'lucide-react';
 import { vocalAudio, VOCAL_PITCHES } from '../utils/audio';
-import { EXISTING_KIWIFY_CHECKOUT_URL } from '../config/pricing';
+import { PLANS_SECTION_ANCHOR } from '../config/pricing';
 import { trackInitiateCheckout } from '../utils/pixel';
 
 interface ShowcaseSectionProps {
@@ -12,7 +12,6 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({ onContactClick
   const [playingNote, setPlayingNote] = useState<string | null>(null);
   const [selectedVideo, setSelectedVideo] = useState<number>(0);
   const [isPlayingAudioDemo, setIsPlayingAudioDemo] = useState(false);
-  const kiwifyUrl = EXISTING_KIWIFY_CHECKOUT_URL;
 
   const handlePlayNote = (noteObj: typeof VOCAL_PITCHES[0]) => {
     setPlayingNote(noteObj.note);
@@ -172,9 +171,7 @@ export const ShowcaseSection: React.FC<ShowcaseSectionProps> = ({ onContactClick
                   {currentShowcase.description}
                 </p>
                 <a
-                  href={kiwifyUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={PLANS_SECTION_ANCHOR}
                   onClick={() => trackInitiateCheckout()}
                   className="w-full py-3 px-4 text-xs font-bold text-white bg-[#E31837] hover:bg-[#c4122d] rounded-lg shadow-md transition-colors text-center flex items-center justify-center gap-2"
                 >
